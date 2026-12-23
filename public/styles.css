@@ -363,6 +363,17 @@ main { position: relative; z-index: 1; }
 .card__swatch--pink { background: var(--coral); }
 .card__swatch--teal { background: var(--teal); }
 .card__swatch--yellow { background: #ffd35c; }
+
+.card__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: var(--border) solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 0 4px 0 rgba(4, 14, 22, 0.55);
+  margin-bottom: 0.4rem;
+}
 .card__swatch--mystery { background: repeating-linear-gradient(45deg, var(--night-2), var(--night-2) 8px, var(--night-3) 8px, var(--night-3) 16px); }
 
 /* ---------- steps ---------- */
@@ -412,6 +423,14 @@ main { position: relative; z-index: 1; }
 }
 @media (max-width: 820px) { .about { grid-template-columns: 1fr; } }
 .about__text p { color: #d9eef0; }
+.about__side { display: grid; gap: 1.4rem; align-content: start; }
+.about__photo {
+  width: 100%;
+  border: var(--border) solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 0 rgba(4, 14, 22, 0.55);
+  transform: rotate(1.5deg);
+}
 .about__facts { display: grid; gap: 1.2rem; }
 .fact {
   display: flex;
