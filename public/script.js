@@ -1,4 +1,4 @@
-// Midnight Slimes — little bits of night-sky magic
+// Midnight Slimes: little bits of night-sky magic
 (function () {
   "use strict";
 
@@ -67,7 +67,7 @@
         addons.push(cb.value);
       });
 
-      var subject = "Custom slime order — " + data.get("name");
+      var subject = "Custom slime order from " + data.get("name");
       var body =
         "Howdy Midnight Slimes! 🌙\n\n" +
         "Name: " + data.get("name") + "\n" +
@@ -76,7 +76,7 @@
         "Jar size: " + data.get("size") + "\n" +
         "Add-ons: " + (addons.length ? addons.join(", ") : "none yet") + "\n\n" +
         "My dream slime:\n" + data.get("idea") + "\n\n" +
-        "— sent from midnightslimes.com";
+        "- sent from midnightslimes.com";
 
       window.location.href =
         "mailto:howdy@midnightslimes.com" +

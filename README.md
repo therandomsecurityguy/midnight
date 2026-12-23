@@ -20,7 +20,7 @@ python3 -m http.server -d public 8080
    npx wrangler login
    ```
 
-2. Deploy — this uploads `public/` and attaches the custom domains from `wrangler.jsonc`:
+2. Deploy: this uploads `public/` and attaches the custom domains from `wrangler.jsonc`:
 
    ```sh
    npx wrangler deploy
