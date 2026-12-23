@@ -1,2 +1,2 @@
-# mightnight
+# midtnight
 Home of midnightslimes.com
