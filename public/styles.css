@@ -363,6 +363,11 @@ main { position: relative; z-index: 1; }
 .card__swatch--pink { background: var(--coral); }
 .card__swatch--teal { background: var(--teal); }
 .card__swatch--yellow { background: #ffd35c; }
+.card__swatch--grape { background: #9b6fd0; }
+.card__swatch--zodiac { background: linear-gradient(160deg, #3d2f63, #6a4d9e); }
+.card__swatch--apple { background: var(--coral); }
+.card__swatch--lavender { background: #d5c2f2; }
+.card__swatch--rose { background: #f9b7c6; }
 
 .card__photo {
   display: block;
