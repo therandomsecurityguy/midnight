@@ -1,0 +1,17 @@
+// Cloudflare Workers static-asset deployment for midnightslimes.com
+// Deploy with: npx wrangler deploy
+{
+  "name": "midnight-slimes",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./public",
+    // Serve public/404.html for unknown paths
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    // Custom domains must already exist as zones in your Cloudflare account.
+    // wrangler attaches this worker to them on deploy.
+    { "pattern": "midnightslimes.com", "custom_domain": true },
+    { "pattern": "www.midnightslimes.com", "custom_domain": true }
+  ]
+}
